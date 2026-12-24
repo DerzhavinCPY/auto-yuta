@@ -1,0 +1,43 @@
+{
+ "actions": [],
+ "autoname": "hash",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "vehicle", "daily_rate_snapshot", "issue_date", "expected_return_date",
+  "customer_name", "customer_middle_name", "phone", "customer_email", "customer_type", "company_name", "comment",
+  "status", "client", "inquiry", "deal", "confirmation_email_queue", "token_hash"
+ ],
+ "fields": [
+  {"fieldname": "vehicle", "fieldtype": "Link", "label": "Автомобиль", "options": "Rental Vehicle", "reqd": 1, "set_only_once": 1, "in_list_view": 1},
+  {"fieldname": "daily_rate_snapshot", "fieldtype": "Currency", "label": "Тариф на момент заявки, ₽ / сутки", "precision": "0", "read_only": 1, "non_negative": 1},
+  {"fieldname": "issue_date", "fieldtype": "Date", "label": "Дата выдачи", "reqd": 1, "set_only_once": 1, "in_list_view": 1},
+  {"fieldname": "expected_return_date", "fieldtype": "Date", "label": "Ожидаемая дата возврата", "reqd": 1, "set_only_once": 1},
+  {"fieldname": "customer_name", "fieldtype": "Data", "label": "Имя", "length": 140, "reqd": 1, "set_only_once": 1},
+  {"fieldname": "customer_middle_name", "fieldtype": "Data", "label": "Отчество", "length": 140},
+  {"fieldname": "phone", "fieldtype": "Data", "label": "Телефон", "length": 32, "reqd": 1, "set_only_once": 1, "in_list_view": 1},
+  {"fieldname": "customer_email", "fieldtype": "Data", "options": "Email", "label": "Электронная почта", "length": 140},
+  {"fieldname": "customer_type", "fieldtype": "Select", "label": "Тип клиента", "options": "Частное лицо\nОрганизация", "reqd": 1, "set_only_once": 1},
+  {"fieldname": "company_name", "fieldtype": "Data", "label": "Название организации", "length": 140, "set_only_once": 1},
+  {"fieldname": "comment", "fieldtype": "Small Text", "label": "Комментарий", "set_only_once": 1},
+  {"fieldname": "status", "fieldtype": "Select", "label": "Статус", "options": "Новая\nПодтверждена\nОтказ\nОтменена\nВыдана", "default": "Новая", "reqd": 1, "in_list_view": 1, "in_standard_filter": 1},
+  {"fieldname": "client", "fieldtype": "Link", "label": "Клиент", "options": "Rental Client"},
+  {"fieldname": "inquiry", "fieldtype": "Link", "label": "Обращение", "options": "Rental Inquiry"},
+  {"fieldname": "deal", "fieldtype": "Link", "label": "Сделка", "options": "Rental Deal"},
+  {"fieldname": "confirmation_email_queue", "fieldtype": "Data", "length": 140, "label": "Письмо подтверждения", "read_only": 1, "no_copy": 1},
+  {"fieldname": "token_hash", "fieldtype": "Data", "label": "Хеш ключа управления", "length": 64, "hidden": 1, "read_only": 1, "unique": 1, "no_copy": 1}
+ ],
+ "links": [],
+ "module": "Rental Inquiries",
+ "name": "Rental Booking Request",
+ "naming_rule": "Random",
+ "permissions": [
+  {"role": "System Manager", "read": 1, "write": 1, "create": 1}
+ ],
+ "search_fields": "customer_name,phone,vehicle,issue_date,expected_return_date,status",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "customer_name",
+ "track_changes": 1
+}

@@ -1,0 +1,44 @@
+{
+  "inventory_number": "028",
+  "brand": "Lada",
+  "model": "Vesta",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Эконом",
+  "color": "Чёрный",
+  "year": 2024,
+  "transmission": "Механика",
+  "power_hp": 106,
+  "body_type": "Седан",
+  "mileage_km": 38700,
+  "registration_plate": "Р353ОС 18",
+  "asset_value": "728365.00",
+  "public_slug": "lada-vesta-black-p353oc-18",
+  "daily_rate": "2000.00",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Lada Vesta, чёрный, госномер Р353ОС 18, ракурс 01",
+      "working_source_path": "фото для карточки измененные/028/028-01.png",
+      "public_asset_path": "rental_fleet/vehicles/economy/lada-vesta-black-p353oc-18/view-1.png",
+      "source_width": 1448,
+      "source_height": 1086,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Lada Vesta, чёрный, госномер Р353ОС 18, ракурс 02",
+      "working_source_path": "фото для карточки измененные/028/028-02.png",
+      "public_asset_path": "rental_fleet/vehicles/economy/lada-vesta-black-p353oc-18/view-2.png",
+      "source_width": 1448,
+      "source_height": 1086,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

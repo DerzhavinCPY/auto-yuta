@@ -1,0 +1,44 @@
+{
+  "inventory_number": "053",
+  "brand": "Nissan",
+  "model": "X-Trail",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Комфорт",
+  "color": "Белый",
+  "year": 2024,
+  "transmission": "Вариатор",
+  "power_hp": 163,
+  "body_type": "Кроссовер",
+  "mileage_km": 37400,
+  "registration_plate": "М141РР 18",
+  "daily_rate": "4500.00",
+  "asset_value": "1916750.00",
+  "public_slug": "nissan-x-trail-white-m141pp-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Nissan X-Trail, белый цвет, госномер М141РР 18, ракурс 01.",
+      "working_source_path": "фото для карточки измененные/053/053-01.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/nissan-x-trail-white-m141pp-18/view-1.png",
+      "source_width": 1774,
+      "source_height": 887,
+      "plate_visible": false,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Nissan X-Trail, белый цвет, госномер М141РР 18, ракурс 02.",
+      "working_source_path": "фото для карточки измененные/053/053-02.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/nissan-x-trail-white-m141pp-18/view-2.png",
+      "source_width": 1448,
+      "source_height": 1086,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

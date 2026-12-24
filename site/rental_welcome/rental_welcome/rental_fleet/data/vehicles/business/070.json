@@ -1,0 +1,44 @@
+{
+  "inventory_number": "070",
+  "brand": "Kia",
+  "model": "K5",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Бизнес",
+  "color": "Белый",
+  "year": 2024,
+  "transmission": "Автомат",
+  "power_hp": 160,
+  "body_type": "Седан",
+  "mileage_km": 36550,
+  "registration_plate": "Е777ЕЕ 18",
+  "daily_rate": "5000.00",
+  "asset_value": "2557500.00",
+  "public_slug": "kia-k5-white-e777ee-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Kia K5, белый, Е777ЕЕ 18, ракурс 01",
+      "working_source_path": "фото для карточки измененные/070/070-01.png",
+      "public_asset_path": "rental_fleet/vehicles/business/kia-k5-white-e777ee-18/view-1.png",
+      "source_width": 1672,
+      "source_height": 941,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Kia K5, белый, Е777ЕЕ 18, ракурс 02",
+      "working_source_path": "фото для карточки измененные/070/070-02.png",
+      "public_asset_path": "rental_fleet/vehicles/business/kia-k5-white-e777ee-18/view-2.png",
+      "source_width": 1669,
+      "source_height": 942,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

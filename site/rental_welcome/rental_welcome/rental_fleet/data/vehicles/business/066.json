@@ -1,0 +1,44 @@
+{
+  "inventory_number": "066",
+  "brand": "BMW",
+  "model": "X5",
+  "modification": "xDrive30d",
+  "generation": "G05",
+  "rental_class": "Бизнес",
+  "color": "Белый",
+  "year": 2024,
+  "transmission": "Автомат",
+  "power_hp": 286,
+  "body_type": "Кроссовер",
+  "mileage_km": 36150,
+  "registration_plate": "О007ОО 18",
+  "daily_rate": "15000.00",
+  "asset_value": "5135625.00",
+  "public_slug": "bmw-x5-white-o007oo-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "BMW X5 xDrive30d, белый, О007ОО 18, ракурс 01",
+      "working_source_path": "фото для карточки измененные/066/066-01.png",
+      "public_asset_path": "rental_fleet/vehicles/business/bmw-x5-white-o007oo-18/view-1.png",
+      "source_width": 1536,
+      "source_height": 1024,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "BMW X5 xDrive30d, белый, О007ОО 18, ракурс 02",
+      "working_source_path": "фото для карточки измененные/066/066-02.png",
+      "public_asset_path": "rental_fleet/vehicles/business/bmw-x5-white-o007oo-18/view-2.png",
+      "source_width": 1536,
+      "source_height": 1024,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

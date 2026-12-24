@@ -1,0 +1,32 @@
+{
+ "doctype": "DocType",
+ "name": "Rental Inquiry",
+ "module": "Rental Inquiries",
+ "autoname": "hash",
+ "allow_rename": 0,
+ "is_submittable": 0,
+ "engine": "InnoDB",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "field_order": ["client", "contact_date", "channel", "outcome", "refusal_reason", "vehicle", "requested_issue_date", "requested_return_date"],
+ "fields": [
+  {
+   "fieldname": "client",
+   "fieldtype": "Link",
+   "label": "Клиент",
+   "options": "Rental Client",
+   "reqd": 1,
+   "set_only_once": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {"fieldname": "contact_date", "fieldtype": "Date", "label": "Дата обращения", "in_list_view": 1, "in_standard_filter": 1},
+  {"fieldname": "channel", "fieldtype": "Select", "label": "Канал обращения", "options": "\nСайт\nТелефон", "in_standard_filter": 1},
+  {"fieldname": "outcome", "fieldtype": "Select", "label": "Результат обращения", "options": "\nСделка оформлена\nОтказ компании\nОтказ клиента", "in_standard_filter": 1},
+  {"fieldname": "refusal_reason", "fieldtype": "Small Text", "label": "Причина отказа"},
+  {"fieldname": "vehicle", "fieldtype": "Link", "label": "Запрошенный автомобиль", "options": "Rental Vehicle"},
+  {"fieldname": "requested_issue_date", "fieldtype": "Date", "label": "Запрошенная дата выдачи"},
+  {"fieldname": "requested_return_date", "fieldtype": "Date", "label": "Запрошенная дата возврата"}
+ ],
+ "permissions": [{"role": "System Manager", "read": 1, "write": 1, "create": 1, "report": 1}]
+}

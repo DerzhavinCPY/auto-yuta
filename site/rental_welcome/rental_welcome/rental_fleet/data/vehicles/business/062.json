@@ -1,0 +1,44 @@
+{
+  "inventory_number": "062",
+  "brand": "Toyota",
+  "model": "Camry",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Бизнес",
+  "color": "Белый",
+  "year": 2024,
+  "transmission": "Автомат",
+  "power_hp": 204,
+  "body_type": "Седан",
+  "mileage_km": 35950,
+  "registration_plate": "Н777НН 18",
+  "daily_rate": "6000.00",
+  "asset_value": "2103750.00",
+  "public_slug": "toyota-camry-white-h777hh-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Toyota Camry, белый, Н777НН 18, ракурс 01",
+      "working_source_path": "фото для карточки измененные/062/062-01.png",
+      "public_asset_path": "rental_fleet/vehicles/business/toyota-camry-white-h777hh-18/view-1.png",
+      "source_width": 1536,
+      "source_height": 1024,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Toyota Camry, белый, Н777НН 18, ракурс 02",
+      "working_source_path": "фото для карточки измененные/062/062-02.png",
+      "public_asset_path": "rental_fleet/vehicles/business/toyota-camry-white-h777hh-18/view-2.png",
+      "source_width": 1536,
+      "source_height": 1024,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

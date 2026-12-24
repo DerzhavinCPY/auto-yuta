@@ -1,0 +1,44 @@
+{
+  "inventory_number": "072",
+  "brand": "Nissan",
+  "model": "Teana",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Бизнес",
+  "color": "Белый",
+  "year": 2024,
+  "transmission": "Вариатор",
+  "power_hp": 243,
+  "body_type": "Седан",
+  "mileage_km": 26850,
+  "registration_plate": "С999СС 18",
+  "daily_rate": "5000.00",
+  "asset_value": "1725500.00",
+  "public_slug": "nissan-teana-white-c999cc-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Nissan Teana, белый, С999СС 18 — ракурс 01",
+      "working_source_path": "фото для карточки измененные/072/072-01.png",
+      "public_asset_path": "rental_fleet/vehicles/business/nissan-teana-white-c999cc-18/view-1.png",
+      "source_width": 1672,
+      "source_height": 941,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Nissan Teana, белый, С999СС 18 — ракурс 02",
+      "working_source_path": "фото для карточки измененные/072/072-02.png",
+      "public_asset_path": "rental_fleet/vehicles/business/nissan-teana-white-c999cc-18/view-2.png",
+      "source_width": 1672,
+      "source_height": 941,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

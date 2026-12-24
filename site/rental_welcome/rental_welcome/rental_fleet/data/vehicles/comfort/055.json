@@ -1,0 +1,44 @@
+{
+  "inventory_number": "055",
+  "brand": "Omoda",
+  "model": "S5",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Комфорт",
+  "color": "Белый",
+  "year": 2024,
+  "transmission": "Вариатор",
+  "power_hp": 147,
+  "body_type": "Седан",
+  "mileage_km": 27700,
+  "registration_plate": "М171РР 18",
+  "daily_rate": "4000.00",
+  "asset_value": "862750.00",
+  "public_slug": "omoda-s5-white-m171pp-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Omoda S5, белый цвет, госномер М171РР 18, ракурс 01.",
+      "working_source_path": "фото для карточки измененные/055/055-01.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/omoda-s5-white-m171pp-18/view-1.png",
+      "source_width": 1625,
+      "source_height": 968,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Omoda S5, белый цвет, госномер М171РР 18, ракурс 02.",
+      "working_source_path": "фото для карточки измененные/055/055-02.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/omoda-s5-white-m171pp-18/view-2.png",
+      "source_width": 1535,
+      "source_height": 1025,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

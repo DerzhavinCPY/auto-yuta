@@ -1,0 +1,44 @@
+{
+  "inventory_number": "077",
+  "brand": "Ford",
+  "model": "Mondeo",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Бизнес",
+  "color": "Чёрный",
+  "year": 2024,
+  "transmission": "Автомат",
+  "power_hp": 261,
+  "body_type": "Седан",
+  "mileage_km": 33800,
+  "registration_plate": "Х666ХХ 18",
+  "daily_rate": "5000.00",
+  "asset_value": "2405000.00",
+  "public_slug": "ford-mondeo-black-x666xx-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Ford Mondeo, чёрный, Х666ХХ 18 — ракурс 01",
+      "working_source_path": "фото для карточки измененные/077/077-01.png",
+      "public_asset_path": "rental_fleet/vehicles/business/ford-mondeo-black-x666xx-18/view-1.png",
+      "source_width": 1774,
+      "source_height": 887,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Ford Mondeo, чёрный, Х666ХХ 18 — ракурс 02",
+      "working_source_path": "фото для карточки измененные/077/077-02.png",
+      "public_asset_path": "rental_fleet/vehicles/business/ford-mondeo-black-x666xx-18/view-2.png",
+      "source_width": 1448,
+      "source_height": 1086,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

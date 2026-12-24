@@ -1,0 +1,67 @@
+{% extends "templates/public_site/base.html" %}
+{% block content %}
+      <div class="heading">
+        <div><p class="eyebrow"><a href="/cars">Автомобили</a> / {{ (vehicle.rental_class) | e }}</p><h1>{{ (vehicle.display_name) | e }}</h1></div>
+      </div>
+      <article class="car-card" aria-label="{{ (vehicle.color) | e }} {{ (vehicle.display_name) | e }}{% if vehicle.modification %} {{ (vehicle.modification) | e }}{% endif %}">
+        <div class="gallery" role="region" aria-label="Фотографии автомобиля">
+          <div class="stage">
+            <div class="stage-top"><span class="class-badge">{{ (vehicle.rental_class) | e }}</span><span class="photo-count" id="photo-count" aria-live="polite">01 / 02</span></div>
+            <div class="vehicle-picture" data-angle="1"><img id="car-photo" src="{{ (vehicle.photos[0].url) | e }}" width="{{ (vehicle.photos[0].source_width) | e }}" height="{{ (vehicle.photos[0].source_height) | e }}" alt="{{ (vehicle.photos[0].alt) | e }}" fetchpriority="high"></div>
+          </div>
+          <div class="thumbnails" role="group" aria-label="Выбрать ракурс">
+            {% for photo in vehicle.photos %}
+            <button type="button" class="thumbnail" data-photo="{{ (photo.view) | e }}" aria-pressed="{{ ('true' if loop.first else 'false') | e }}" aria-label="Показать {{ (vehicle.display_name) | e }} — {{ (photo.caption) | e }}">
+              <span class="thumbnail-picture" data-angle="{{ (photo.view) | e }}"><img src="{{ (photo.url) | e }}" width="{{ (photo.source_width) | e }}" height="{{ (photo.source_height) | e }}" alt=""></span>
+              <span><b>0{{ (photo.view) | e }}</b></span>
+            </button>
+            {% endfor %}
+          </div>
+        </div>
+        <section class="information" aria-label="Характеристики и стоимость проката">
+          <div class="model-line"><h2>{{ (vehicle.modification or vehicle.model) | e }}</h2>{% if vehicle.generation %}<span class="generation">{{ (vehicle.generation) | e }}</span>{% endif %}</div>
+          <p class="body-type">{{ (vehicle.body_type) | e }}</p>
+          <div class="plate-row">
+            <span class="plate-label">Госномер</span>
+            <img class="plate" src="{{ (vehicle.plate_url) | e }}" width="520" height="112" alt="{{ (vehicle.registration_plate) | e }}">
+          </div>
+          <dl class="spec-grid">
+            <div><dt>Год выпуска</dt><dd>{{ (vehicle.year) | e }}</dd></div>
+            <div><dt>Коробка передач</dt><dd>{{ (vehicle.transmission) | e }}</dd></div>
+            <div><dt>Мощность</dt><dd>{{ (vehicle.power_hp) | e }} л.с.</dd></div>
+            <div><dt>Цвет</dt><dd><span class="color-dot{% if vehicle.color == 'Белый' %} color-dot-white{% endif %}" aria-hidden="true"></span>{{ (vehicle.color) | e }}</dd></div>
+            <div><dt>Пробег</dt><dd>{{ (vehicle.mileage) | e }} км</dd></div>
+            <div class="booking-cell"><dt class="visually-hidden">Бронирование</dt><dd><a class="booking-button" href="/booking?car={{ vehicle.public_slug | e }}">Забронировать</a></dd></div>
+          </dl>
+          <div class="rental-price">
+            <div class="delivery-help">
+              <button class="delivery-help-toggle" type="button" aria-label="Условия доставки и возврата автомобиля" aria-controls="delivery-tooltip" aria-describedby="delivery-tooltip" aria-expanded="false" title="Доставка по Ижевску — 1 500 ₽.&#10;Забор по Ижевску — 1 500 ₽.&#10;За городом — по договорённости.">?</button>
+              <div class="delivery-tooltip" id="delivery-tooltip" role="tooltip" hidden>
+                <p>Доставка по Ижевску — 1 500 ₽.</p>
+                <p>Забор по Ижевску — 1 500 ₽.</p>
+                <p>За городом — по договорённости.</p>
+              </div>
+            </div>
+          <p class="price"><strong>{{ (vehicle.rate) | e }} ₽</strong><span>/ сутки</span></p>
+          </div>
+          <details id="specifications">
+            <summary>Все характеристики</summary>
+            <dl class="full-specs">
+              <div><dt>Марка</dt><dd>{{ (vehicle.brand) | e }}</dd></div>
+              <div><dt>Модель</dt><dd>{{ (vehicle.model) | e }}{% if vehicle.modification and vehicle.modification not in vehicle.model %} {{ (vehicle.modification) | e }}{% endif %}</dd></div>
+              {% if vehicle.generation %}<div><dt>Поколение</dt><dd>{{ (vehicle.generation) | e }}</dd></div>{% endif %}
+              <div><dt>Класс проката</dt><dd>{{ (vehicle.rental_class) | e }}</dd></div>
+              <div><dt>Кузов</dt><dd>{{ (vehicle.body_type) | e }}</dd></div>
+              <div><dt>Пробег</dt><dd>{{ (vehicle.mileage) | e }} км</dd></div>
+            </dl>
+          </details>
+        </section>
+      </article>
+{% endblock %}
+{% block footer_start %}<a class="catalog-back" data-catalog-back href="/cars?class_key={{ (vehicle.class_key) | e }}" aria-label="Назад к автомобилям" title="Назад к автомобилям"><svg width="68" height="40" viewBox="0 0 64 36" aria-hidden="true"><path d="M58 18H6M22 4 6 18 22 32"/></svg></a>{% endblock %}
+{% block footer %}{{ (vehicle.display_name) | e }}{% endblock %}
+{% block scripts %}
+  <script type="application/json" id="vehicle-gallery-data">{{ gallery_json | safe }}</script>
+  <script src="/assets/rental_welcome/public_site/js/vehicle-gallery.js?v=2" defer></script>
+  <script src="/assets/rental_welcome/public_site/js/vehicle-help.js?v=1" defer></script>
+{% endblock %}

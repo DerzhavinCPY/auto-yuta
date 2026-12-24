@@ -1,0 +1,44 @@
+{
+  "inventory_number": "046",
+  "brand": "Hyundai",
+  "model": "Elantra",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Комфорт",
+  "color": "Чёрный",
+  "year": 2024,
+  "transmission": "Вариатор",
+  "power_hp": 149,
+  "body_type": "Седан",
+  "mileage_km": 38450,
+  "registration_plate": "С818ОО 18",
+  "daily_rate": "3000.00",
+  "asset_value": "985463.00",
+  "public_slug": "hyundai-elantra-black-c818oo-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Hyundai Elantra, чёрный цвет, госномер С818ОО 18, ракурс 01.",
+      "working_source_path": "фото для карточки измененные/046/046-01.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/hyundai-elantra-black-c818oo-18/view-1.png",
+      "source_width": 1754,
+      "source_height": 896,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Hyundai Elantra, чёрный цвет, госномер С818ОО 18, ракурс 02.",
+      "working_source_path": "фото для карточки измененные/046/046-02.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/hyundai-elantra-black-c818oo-18/view-2.png",
+      "source_width": 1605,
+      "source_height": 980,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

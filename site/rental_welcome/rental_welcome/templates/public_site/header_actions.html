@@ -1,0 +1,5 @@
+<div class="header-actions" role="group" aria-label="Информация о прокате">
+  <a class="header-action" href="/"{% if header_home_page | default(false) %} aria-current="page"{% endif %}>Главная</a>
+  <a class="header-action" href="/rental-terms"{% if terms_page | default(false) %} aria-current="page"{% endif %}>Условия аренды</a>
+  <a class="header-action" href="/contacts"{% if contacts_page | default(false) %} aria-current="page"{% endif %}>Связаться с нами</a>
+</div>

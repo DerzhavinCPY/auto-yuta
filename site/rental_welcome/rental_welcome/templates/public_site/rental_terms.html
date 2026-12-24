@@ -1,0 +1,44 @@
+{% extends "templates/public_site/base.html" %}
+{% block extra_head %}
+  <link rel="stylesheet" href="/assets/rental_welcome/public_site/css/rental-terms.css?v=1">
+{% endblock %}
+{% block content %}
+  <div class="heading terms-heading">
+    <div>
+      <p class="eyebrow"><a href="/">Auto-YUTA</a> / Информация о прокате</p>
+      <h1>Условия аренды</h1>
+      <p class="terms-intro">Всё, что нужно знать перед поездкой.</p>
+    </div>
+  </div>
+  <dl class="terms-facts">
+    {% for label, value in terms_facts %}
+    <div><dt>{{ label | e }}</dt><dd>{{ value | e }}</dd></div>
+    {% endfor %}
+  </dl>
+  <div class="terms-layout">
+    <nav class="terms-nav" aria-label="Разделы условий аренды">
+      <p>На этой странице</p>
+      <ol>
+        {% for section in terms_sections %}
+        <li><a href="#{{ section.id | e }}">{{ section.title | e }}</a></li>
+        {% endfor %}
+      </ol>
+    </nav>
+    <div class="terms-content">
+      {% for section in terms_sections %}
+      <section class="terms-section" id="{{ section.id | e }}" aria-labelledby="{{ section.id | e }}-title">
+        <div class="terms-section-heading">
+          <span class="terms-number" aria-hidden="true">{{ '%02d' | format(loop.index) }}</span>
+          <h2 id="{{ section.id | e }}-title">{{ section.title | e }}</h2>
+        </div>
+        {% for paragraph in section.paragraphs %}<p>{{ paragraph | e }}</p>{% endfor %}
+        {% if section['items'] %}
+        <ul>{% for item in section['items'] %}<li>{{ item | e }}</li>{% endfor %}</ul>
+        {% endif %}
+      </section>
+      {% endfor %}
+      <a class="terms-catalog" href="/cars">Выбрать автомобиль <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+{% endblock %}
+{% block footer %}Условия аренды автомобилей{% endblock %}

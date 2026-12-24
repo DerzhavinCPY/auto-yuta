@@ -1,0 +1,22 @@
+{
+ "doctype": "DocType",
+ "name": "Rental Vehicle Photo",
+ "module": "Rental Fleet",
+ "istable": 1,
+ "engine": "InnoDB",
+ "field_order": ["view", "caption", "alt", "working_file", "public_url", "source_width", "source_height", "plate_visible", "plate_url", "plate_corners", "public_file"],
+ "fields": [
+  {"fieldname": "view", "fieldtype": "Int", "label": "Ракурс", "reqd": 1, "in_list_view": 1},
+  {"fieldname": "caption", "fieldtype": "Data", "label": "Подпись ракурса", "reqd": 1, "in_list_view": 1},
+  {"fieldname": "alt", "fieldtype": "Data", "label": "Описание фотографии", "reqd": 1},
+  {"fieldname": "working_file", "fieldtype": "Attach Image", "label": "Приватный рабочий файл", "reqd": 1},
+  {"fieldname": "public_url", "fieldtype": "Data", "label": "Публичная фотография", "read_only": 1},
+  {"fieldname": "source_width", "fieldtype": "Int", "label": "Ширина исходника, px", "reqd": 1, "read_only": 1},
+  {"fieldname": "source_height", "fieldtype": "Int", "label": "Высота исходника, px", "reqd": 1, "read_only": 1},
+  {"fieldname": "plate_visible", "fieldtype": "Check", "label": "Номерная площадка видна", "default": "0"},
+  {"fieldname": "plate_url", "fieldtype": "Data", "label": "SVG номера для проекции", "read_only": 1},
+  {"fieldname": "plate_corners", "fieldtype": "Code", "options": "JSON", "label": "Углы проекции"},
+  {"fieldname": "public_file", "fieldtype": "Link", "options": "File", "label": "Файл публичного снимка", "read_only": 1, "hidden": 1}
+ ],
+ "permissions": []
+}

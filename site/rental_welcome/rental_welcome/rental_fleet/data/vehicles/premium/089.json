@@ -1,0 +1,44 @@
+{
+  "inventory_number": "089",
+  "brand": "Porsche",
+  "model": "Cayenne",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Премиум",
+  "color": "Чёрный",
+  "year": 2025,
+  "transmission": "Автомат",
+  "power_hp": 353,
+  "body_type": "Кроссовер",
+  "mileage_km": 35700,
+  "registration_plate": "С001СС 18",
+  "daily_rate": "20000.00",
+  "asset_value": "5589375.00",
+  "public_slug": "porsche-cayenne-black-c001cc-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Вид спереди",
+      "alt": "Porsche Cayenne, чёрный цвет, вид спереди, госномер С001СС 18",
+      "working_source_path": "фото для карточки измененные/089/089-01_front.png",
+      "public_asset_path": "rental_fleet/vehicles/premium/porsche-cayenne-black-c001cc-18/view-1.png",
+      "source_width": 1738,
+      "source_height": 905,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Вид сзади",
+      "alt": "Porsche Cayenne, чёрный цвет, вид сзади, госномер С001СС 18",
+      "working_source_path": "фото для карточки измененные/089/089-02_rear.png",
+      "public_asset_path": "rental_fleet/vehicles/premium/porsche-cayenne-black-c001cc-18/view-2.png",
+      "source_width": 1710,
+      "source_height": 920,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

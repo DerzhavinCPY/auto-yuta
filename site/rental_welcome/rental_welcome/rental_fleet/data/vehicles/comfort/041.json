@@ -1,0 +1,44 @@
+{
+  "inventory_number": "041",
+  "brand": "Geely",
+  "model": "Emgrand",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Комфорт",
+  "color": "Белый",
+  "year": 2024,
+  "transmission": "Автомат",
+  "power_hp": 122,
+  "body_type": "Седан",
+  "mileage_km": 27500,
+  "registration_plate": "А676МР 18",
+  "daily_rate": "4000.00",
+  "asset_value": "761250.00",
+  "public_slug": "geely-emgrand-white-a676mp-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Geely Emgrand, белый цвет, госномер А676МР 18, ракурс 01",
+      "working_source_path": "фото для карточки измененные/041/041-01.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/geely-emgrand-white-a676mp-18/view-1.png",
+      "source_width": 1504,
+      "source_height": 1046,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Geely Emgrand, белый цвет, госномер А676МР 18, ракурс 02",
+      "working_source_path": "фото для карточки измененные/041/041-02.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/geely-emgrand-white-a676mp-18/view-2.png",
+      "source_width": 1504,
+      "source_height": 1046,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

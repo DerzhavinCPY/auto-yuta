@@ -1,0 +1,44 @@
+{
+  "inventory_number": "050",
+  "brand": "Nissan",
+  "model": "Qashqai",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Комфорт",
+  "color": "Чёрный",
+  "year": 2024,
+  "transmission": "Вариатор",
+  "power_hp": 158,
+  "body_type": "Кроссовер",
+  "mileage_km": 38850,
+  "registration_plate": "А383ММ 18",
+  "daily_rate": "4000.00",
+  "asset_value": "895950.00",
+  "public_slug": "nissan-qashqai-black-a383mm-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Nissan Qashqai, чёрный цвет, госномер А383ММ 18, ракурс 01.",
+      "working_source_path": "фото для карточки измененные/050/050-01.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/nissan-qashqai-black-a383mm-18/view-1.png",
+      "source_width": 1664,
+      "source_height": 945,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Nissan Qashqai, чёрный цвет, госномер А383ММ 18, ракурс 02.",
+      "working_source_path": "фото для карточки измененные/050/050-02.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/nissan-qashqai-black-a383mm-18/view-2.png",
+      "source_width": 1648,
+      "source_height": 954,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

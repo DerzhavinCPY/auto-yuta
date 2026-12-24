@@ -1,0 +1,44 @@
+{
+  "inventory_number": "090",
+  "brand": "Porsche",
+  "model": "Cayenne",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Премиум",
+  "color": "Белый",
+  "year": 2025,
+  "transmission": "Автомат",
+  "power_hp": 353,
+  "body_type": "Кроссовер",
+  "mileage_km": 37550,
+  "registration_plate": "С007СС 18",
+  "daily_rate": "20000.00",
+  "asset_value": "5589375.00",
+  "public_slug": "porsche-cayenne-white-c007cc-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Вид спереди",
+      "alt": "Porsche Cayenne, белый цвет, вид спереди, госномер С007СС 18",
+      "working_source_path": "фото для карточки измененные/090/090-01_front.png",
+      "public_asset_path": "rental_fleet/vehicles/premium/porsche-cayenne-white-c007cc-18/view-1.png",
+      "source_width": 1536,
+      "source_height": 1024,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Вид сзади",
+      "alt": "Porsche Cayenne, белый цвет, вид сзади, госномер С007СС 18",
+      "working_source_path": "фото для карточки измененные/090/090-02_rear.png",
+      "public_asset_path": "rental_fleet/vehicles/premium/porsche-cayenne-white-c007cc-18/view-2.png",
+      "source_width": 1536,
+      "source_height": 1024,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

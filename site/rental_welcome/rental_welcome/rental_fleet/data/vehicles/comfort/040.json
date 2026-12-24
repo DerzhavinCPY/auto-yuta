@@ -1,0 +1,44 @@
+{
+  "inventory_number": "040",
+  "brand": "Geely",
+  "model": "Emgrand",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Комфорт",
+  "color": "Чёрный",
+  "year": 2024,
+  "transmission": "Автомат",
+  "power_hp": 122,
+  "body_type": "Седан",
+  "mileage_km": 25650,
+  "registration_plate": "С828МС 18",
+  "daily_rate": "4000.00",
+  "asset_value": "761250.00",
+  "public_slug": "geely-emgrand-black-c828mc-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Geely Emgrand, чёрный цвет, госномер С828МС 18, ракурс 01",
+      "working_source_path": "фото для карточки измененные/040/040-01.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/geely-emgrand-black-c828mc-18/view-1.png",
+      "source_width": 1576,
+      "source_height": 998,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Geely Emgrand, чёрный цвет, госномер С828МС 18, ракурс 02",
+      "working_source_path": "фото для карточки измененные/040/040-02.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/geely-emgrand-black-c828mc-18/view-2.png",
+      "source_width": 1448,
+      "source_height": 1086,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

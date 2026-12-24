@@ -1,0 +1,21 @@
+{
+ "doctype": "DocType",
+ "name": "Rental Client",
+ "module": "Rental Clients",
+ "autoname": "hash",
+ "is_submittable": 0,
+ "engine": "InnoDB",
+ "title_field": "full_name",
+ "show_title_field_in_link": 1,
+ "search_fields": "full_name,last_name,first_name,middle_name,phone",
+ "field_order": ["last_name", "first_name", "middle_name", "address", "phone", "full_name"],
+ "fields": [
+  {"fieldname": "last_name", "fieldtype": "Data", "label": "Фамилия", "reqd": 1},
+  {"fieldname": "first_name", "fieldtype": "Data", "label": "Имя", "reqd": 1},
+  {"fieldname": "middle_name", "fieldtype": "Data", "label": "Отчество"},
+  {"fieldname": "address", "fieldtype": "Small Text", "label": "Адрес", "reqd": 1, "in_list_view": 1},
+  {"fieldname": "phone", "fieldtype": "Data", "label": "Телефон", "reqd": 1, "in_list_view": 1, "in_standard_filter": 1},
+  {"fieldname": "full_name", "fieldtype": "Data", "label": "ФИО", "length": 422, "read_only": 1, "in_standard_filter": 1}
+ ],
+ "permissions": [{"role": "System Manager", "read": 1, "create": 1, "write": 1, "report": 1}]
+}

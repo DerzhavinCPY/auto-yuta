@@ -1,0 +1,44 @@
+{
+  "inventory_number": "033",
+  "brand": "Toyota",
+  "model": "Corolla",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Комфорт",
+  "color": "Белый",
+  "year": 2024,
+  "transmission": "Вариатор",
+  "power_hp": 122,
+  "body_type": "Седан",
+  "mileage_km": 37450,
+  "registration_plate": "Р838ХХ 18",
+  "daily_rate": "3500.00",
+  "asset_value": "1134375.00",
+  "public_slug": "toyota-corolla-white-p838xx-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Toyota Corolla, белый цвет, госномер Р838ХХ 18, ракурс 01",
+      "working_source_path": "фото для карточки измененные/033/033-01.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/toyota-corolla-white-p838xx-18/view-1.png",
+      "source_width": 1448,
+      "source_height": 1086,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Toyota Corolla, белый цвет, госномер Р838ХХ 18, ракурс 02",
+      "working_source_path": "фото для карточки измененные/033/033-02.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/toyota-corolla-white-p838xx-18/view-2.png",
+      "source_width": 1731,
+      "source_height": 909,
+      "plate_visible": false,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

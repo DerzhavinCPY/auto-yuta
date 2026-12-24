@@ -1,0 +1,44 @@
+{
+  "inventory_number": "048",
+  "brand": "Hyundai",
+  "model": "Elantra",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Комфорт",
+  "color": "Чёрный",
+  "year": 2024,
+  "transmission": "Вариатор",
+  "power_hp": 149,
+  "body_type": "Седан",
+  "mileage_km": 38650,
+  "registration_plate": "Х696АХ 18",
+  "daily_rate": "3000.00",
+  "asset_value": "985463.00",
+  "public_slug": "hyundai-elantra-black-x696ax-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Hyundai Elantra, чёрный цвет, госномер Х696АХ 18, ракурс 01.",
+      "working_source_path": "фото для карточки измененные/048/048-01.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/hyundai-elantra-black-x696ax-18/view-1.png",
+      "source_width": 1665,
+      "source_height": 944,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Hyundai Elantra, чёрный цвет, госномер Х696АХ 18, ракурс 02.",
+      "working_source_path": "фото для карточки измененные/048/048-02.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/hyundai-elantra-black-x696ax-18/view-2.png",
+      "source_width": 1639,
+      "source_height": 960,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

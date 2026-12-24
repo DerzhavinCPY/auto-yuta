@@ -1,0 +1,15 @@
+{
+  "standard": "ГОСТ Р 50577-2018",
+  "official_record": "https://protect.gost.ru/gost/details/86504e75-dbfe-47fa-b298-1a7b69d1a4b7",
+  "scan_url": "https://meganorm.ru/Data/696/69638.pdf",
+  "scan_file": "gost-r-50577-2018.pdf",
+  "scan_sha256": "c2e8a0c03ec71f5e0791e51e308cc41a3fca53c7f68b6987d1cb819e374cabc6",
+  "pdf_pages": {
+    "letters": 27,
+    "digits": 28
+  },
+  "method": "Black connected silhouettes from the 3308x4678 grayscale scan at threshold 128, pixel-edge boundaries with collinear vertices removed, normalized to the specified height. Existing O/0/1/region18/RUS outlines retained from the approved reference. This is a website graphic, not a manufacturing drawing.",
+  "reference_path": "visualizations/plate-bmw-x5-black.svg",
+  "reference_sha256": "e678adf952e85b90ff2d56c49c7cf69a70bf597005e4818766275bc81246eb6b",
+  "rights": "Normative source retained unchanged. A separate reuse licence was not established; no authorship or licence grant is asserted."
+}

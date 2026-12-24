@@ -1,0 +1,44 @@
+{
+  "inventory_number": "047",
+  "brand": "Hyundai",
+  "model": "Elantra",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Комфорт",
+  "color": "Белый",
+  "year": 2024,
+  "transmission": "Вариатор",
+  "power_hp": 149,
+  "body_type": "Седан",
+  "mileage_km": 36800,
+  "registration_plate": "А585МР 18",
+  "daily_rate": "3000.00",
+  "asset_value": "985463.00",
+  "public_slug": "hyundai-elantra-white-a585mp-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Hyundai Elantra, белый цвет, госномер А585МР 18, ракурс 01.",
+      "working_source_path": "фото для карточки измененные/047/047-01.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/hyundai-elantra-white-a585mp-18/view-1.png",
+      "source_width": 1448,
+      "source_height": 1086,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Hyundai Elantra, белый цвет, госномер А585МР 18, ракурс 02.",
+      "working_source_path": "фото для карточки измененные/047/047-02.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/hyundai-elantra-white-a585mp-18/view-2.png",
+      "source_width": 1312,
+      "source_height": 1199,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

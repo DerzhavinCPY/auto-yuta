@@ -1,0 +1,44 @@
+{
+  "inventory_number": "035",
+  "brand": "Škoda",
+  "model": "Octavia",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Комфорт",
+  "color": "Белый",
+  "year": 2024,
+  "transmission": "DSG",
+  "power_hp": 150,
+  "body_type": "Лифтбек",
+  "mileage_km": 37650,
+  "registration_plate": "А424ММ 18",
+  "daily_rate": "3500.00",
+  "asset_value": "1299375.00",
+  "public_slug": "skoda-octavia-white-a424mm-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Škoda Octavia, белый цвет, госномер А424ММ 18, ракурс 01",
+      "working_source_path": "фото для карточки измененные/035/035-01.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/skoda-octavia-white-a424mm-18/view-1.png",
+      "source_width": 1774,
+      "source_height": 887,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Škoda Octavia, белый цвет, госномер А424ММ 18, ракурс 02",
+      "working_source_path": "фото для карточки измененные/035/035-02.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/skoda-octavia-white-a424mm-18/view-2.png",
+      "source_width": 2172,
+      "source_height": 724,
+      "plate_visible": false,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

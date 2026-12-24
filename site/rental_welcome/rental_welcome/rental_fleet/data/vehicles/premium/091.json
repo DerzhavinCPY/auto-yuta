@@ -1,0 +1,44 @@
+{
+  "inventory_number": "091",
+  "brand": "Mercedes-Benz",
+  "model": "G500",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Премиум",
+  "color": "Чёрный",
+  "year": 2025,
+  "transmission": "Автомат",
+  "power_hp": 449,
+  "body_type": "Внедорожник",
+  "mileage_km": 35900,
+  "registration_plate": "К111КК 18",
+  "daily_rate": "35000.00",
+  "asset_value": "14020325.00",
+  "public_slug": "mercedes-benz-g500-black-k111kk-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Вид спереди",
+      "alt": "Mercedes-Benz G500, чёрный цвет, вид спереди, госномер К111КК 18",
+      "working_source_path": "фото для карточки измененные/091/091-01_front.png",
+      "public_asset_path": "rental_fleet/vehicles/premium/mercedes-benz-g500-black-k111kk-18/view-1.png",
+      "source_width": 1672,
+      "source_height": 941,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Вид сзади",
+      "alt": "Mercedes-Benz G500, чёрный цвет, вид сзади, госномер К111КК 18",
+      "working_source_path": "фото для карточки измененные/091/091-02_rear.png",
+      "public_asset_path": "rental_fleet/vehicles/premium/mercedes-benz-g500-black-k111kk-18/view-2.png",
+      "source_width": 1672,
+      "source_height": 941,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

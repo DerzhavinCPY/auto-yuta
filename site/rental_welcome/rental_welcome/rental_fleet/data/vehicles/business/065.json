@@ -1,0 +1,78 @@
+{
+  "inventory_number": "065",
+  "brand": "BMW",
+  "model": "X5",
+  "modification": "xDrive30d",
+  "generation": "G05",
+  "rental_class": "Бизнес",
+  "color": "Чёрный",
+  "year": 2024,
+  "transmission": "Автомат",
+  "power_hp": 286,
+  "body_type": "Кроссовер",
+  "mileage_km": 37800,
+  "registration_plate": "О001ОО 18",
+  "daily_rate": "15000.00",
+  "asset_value": "5135625.00",
+  "public_slug": "bmw-x5-black",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "BMW X5 xDrive30d, чёрный, О001ОО 18, ракурс 01",
+      "working_source_path": "фото для карточки измененные/065/065-01.png",
+      "public_asset_path": "rental_fleet/vehicles/business/bmw-x5-black/view-1.png",
+      "source_width": 1534,
+      "source_height": 1025,
+      "plate_visible": true,
+      "plate_asset_path": "rental_fleet/vehicles/business/bmw-x5-black/registration.svg",
+      "plate_corners": [
+        [
+          310,
+          695
+        ],
+        [
+          579,
+          714
+        ],
+        [
+          578,
+          787
+        ],
+        [
+          309,
+          759
+        ]
+      ]
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "BMW X5 xDrive30d, чёрный, О001ОО 18, ракурс 02",
+      "working_source_path": "фото для карточки измененные/065/065-02.png",
+      "public_asset_path": "rental_fleet/vehicles/business/bmw-x5-black/view-2.png",
+      "source_width": 1534,
+      "source_height": 1025,
+      "plate_visible": true,
+      "plate_asset_path": "rental_fleet/vehicles/business/bmw-x5-black/registration.svg",
+      "plate_corners": [
+        [
+          613,
+          734
+        ],
+        [
+          944,
+          734
+        ],
+        [
+          944,
+          803
+        ],
+        [
+          613,
+          803
+        ]
+      ]
+    }
+  ]
+}

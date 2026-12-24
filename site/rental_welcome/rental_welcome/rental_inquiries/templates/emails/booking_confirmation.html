@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Бронирование подтверждено — Auto-YUTA</title>
+  <style>
+    body { margin: 0; padding: 36px 16px; background: #e8ebec; font-family: Arial, sans-serif; color: #172023; }
+    table { border-collapse: collapse; }
+    img { display: block; border: 0; }
+    .sheet { width: 100%; max-width: 680px; margin: auto; background: #fff; }
+    .header { padding: 29px 36px; background: #11191b; border-bottom: 4px solid #ff703e; }
+    .brand { font-size: 30px; color: #fff; font-weight: 700; letter-spacing: -.7px; }
+    .slashes { color: #ff703e; font-size: 38px; letter-spacing: -7px; padding-right: 17px; }
+    .tagline { color: #aeb8bc; font-size: 9px; letter-spacing: 2.8px; padding-top: 6px; }
+    .content { padding: 34px 36px 30px; }
+    .state { color: #d54e1e; font-size: 11px; letter-spacing: 1.6px; font-weight: 700; }
+    h1 { margin: 13px 0 18px; font-size: 34px; line-height: 1.12; letter-spacing: -1px; }
+    .intro { margin: 0; color: #59676d; font-size: 14px; line-height: 1.7; }
+    .car { padding: 9px 18px 0; background: #edf1f3; }
+    .car img { width: 100%; height: auto; }
+    .car-name { font-size: 25px; font-weight: 700; letter-spacing: -.5px; }
+    .car-detail { padding-top: 7px; color: #66767d; font-size: 12px; }
+    .plate { font-size: 14px; color: #25343c; font-weight: 700; }
+    .car-title { padding: 20px 36px 24px; border-bottom: 1px solid #e6eaec; }
+    .details { padding: 25px 36px 0; }
+    .label { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: #76858b; padding-bottom: 7px; }
+    .date { font-size: 20px; font-weight: 700; }
+    .dates { padding-bottom: 25px; border-bottom: 1px solid #e6eaec; }
+    .price-row td { padding-top: 14px; font-size: 13px; }
+    .price-row .name { color: #67777e; }
+    .total td { padding-top: 18px; padding-bottom: 15px; font-size: 15px; font-weight: 700; }
+    .total .amount { color: #d54e1e; font-size: 27px; letter-spacing: -.7px; }
+    .deposit { border-top: 1px solid #e6eaec; }
+    .deposit td { padding-top: 15px; font-size: 12px; color: #67777e; }
+    .pickup { margin-top: 26px; border-left: 3px solid #ff703e; background: #f5f7f7; }
+    .pickup td { padding: 16px 19px; font-size: 13px; line-height: 1.65; }
+    .closing { margin: 25px 0 20px; font-size: 13px; line-height: 1.7; color: #67777e; }
+    .call { display: block; padding: 16px 20px; background: #ff703e; text-align: center; color: #11191b; font-size: 14px; font-weight: 700; text-decoration: none; }
+    .footer { margin-top: 26px; border-top: 1px solid #e6eaec; padding: 23px 0 0; font-size: 12px; line-height: 1.7; color: #67777e; }
+    .footer a { color: #67777e; text-decoration: none; }
+    .signature { color: #172023; font-size: 14px; font-weight: 700; }
+    @media (max-width: 520px) {
+      body { padding: 18px 10px; }
+      .header { padding: 24px; }
+      .content { padding: 28px 24px 24px; }
+      .car-title { padding: 20px 24px; }
+      .details { padding: 23px 24px 0; }
+      h1 { font-size: 29px; }
+      .brand { font-size: 27px; }
+      .date { font-size: 17px; }
+    }
+  </style>
+</head>
+<body>
+  <table class="sheet" role="presentation">
+    <tr><td class="header">
+      <table role="presentation"><tr>
+        <td class="slashes" aria-hidden="true">///</td>
+        <td><div class="brand">Auto-YUTA</div><div class="tagline">ПРОКАТ АВТОМОБИЛЕЙ</div></td>
+      </tr></table>
+    </td></tr>
+    <tr><td class="content">
+      <div class="state">Auto-YUTA / ВАША ПОЕЗДКА</div>
+      <h1>Бронирование<br>подтверждено.</h1>
+      <p class="intro">{{ greeting | e }}<br>Мы подтвердили вашу заявку на прокат. Ниже — выбранный автомобиль и данные бронирования.</p>
+    </td></tr>
+    <tr><td class="car"><img embed="booking-car.png" width="608" height="406" alt="{{ color | e }} {{ vehicle_name | e }}, {{ registration_plate | e }}"></td></tr>
+    <tr><td class="car-title">
+      <table role="presentation" width="100%"><tr>
+        <td><div class="car-name">{{ vehicle_name | e }}</div><div class="car-detail">{% if modification %}{{ modification | e }} · {% endif %}{{ rental_class | e }} · {{ color | e }}</div></td>
+        <td align="right" class="plate">{{ registration_plate | e }}</td>
+      </tr></table>
+    </td></tr>
+    <tr><td class="details">
+      <table role="presentation" width="100%"><tr>
+        <td class="dates" width="50%"><div class="label">Дата выдачи</div><div class="date">{{ issue_date | e }}</div></td>
+        <td class="dates" align="right"><div class="label">Ожидаемый возврат</div><div class="date">{{ expected_return_date | e }}</div></td>
+      </tr>
+      <tr class="price-row"><td class="name">Тариф за сутки</td><td align="right">{{ daily_rate | e }}</td></tr>
+      <tr class="price-row"><td class="name">Срок аренды</td><td align="right">{{ rental_days | e }} сут.</td></tr>
+      <tr class="total"><td>Стоимость аренды</td><td align="right" class="amount">{{ planned_amount | e }}</td></tr>
+      <tr class="deposit"><td>Возвратный залог</td><td align="right">{{ deposit | e }}</td></tr>
+      </table>
+      <table class="pickup" role="presentation" width="100%"><tr><td>
+        <div class="label">Офис Auto-YUTA</div>
+        <strong>Ижевск, улица Ленина, 112</strong><br>
+        При получении понадобятся паспорт и водительское удостоверение.
+      </td></tr></table>
+      <p class="closing">Если планы изменились или появились вопросы, свяжитесь с нами — поможем уточнить детали.</p>
+      <a class="call" href="tel:+79002007722">Позвонить в Auto-YUTA · +7 900 200-77-22</a>
+      <div class="footer">
+        С уважением,<br><span class="signature">команда «Auto-YUTA»</span><br>
+        <a href="mailto:mano.3000@mail.ru">mano.3000@mail.ru</a> · +7 (341) 200-77-22
+      </div>
+    </td></tr>
+    <tr><td height="28"></td></tr>
+  </table>
+</body>
+</html>

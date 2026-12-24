@@ -1,0 +1,79 @@
+Rental Vehicle,Автомобиль
+Rental Vehicle Photo,Фотография автомобиля
+Rental Client,Клиент
+Rental Inquiry,Обращение
+Rental Deal,Сделка
+Rental Booking Request,Заявка на бронирование
+Rental Deal Register,Реестр сделок
+Rental Fleet Values,Стоимость автопарка
+Rental Welcome,Управление прокатом
+Rental Fleet,Автопарк
+Rental Clients,Клиенты
+Rental Inquiries,Обращения и брони
+Rental Deals,Сделки
+Rental Analysis,Финансовый анализ
+ID,Номер записи
+Email,Электронная почта
+Last Modified By,Последним изменил
+Show Filters,Показать фильтры
+No records found,Записи не найдены
+Add {0},Добавить: {0}
+Add {0},Добавить: {0},Primary action in list view
+New {0},Новая запись: {0}
+1 uploaded file is waiting for review.,Один загруженный файл ожидает проверки.
+Add manually,Добавить вручную
+Add many from a spreadsheet,Добавить несколько записей из таблицы
+All Results,Все результаты
+Apply Assignment Rule,Применить правило назначения
+Clear Assignment,Снять назначение
+Clear the filters to see all records.,Сбросьте фильтры для просмотра всех записей.
+Configure,Настроить
+Configure search settings,Настроить поиск
+Create from PDFs or images,Создать из PDF или изображений
+Create your first {0} to get started.,Создайте первую запись в разделе «{0}».
+Customize Quick Filters,Настроить быстрые фильтры
+Delete All Documents,Удалить все документы
+Deleting documents...,Удаление документов…
+Do you want to delete {0} along with all linked documents?,Удалить {0} вместе со всеми связанными документами?
+Enter {0},Введите значение поля «{0}»
+Fill in a blank form,Заполнить пустую форму
+Invalid ,Некорректное значение:
+Last Edited By You,Последнее изменение внесли вы
+Last Edited By {0},Последнее изменение: {0}
+Navigate list down,Перейти к следующей строке списка
+Navigate list up,Перейти к предыдущей строке списка
+No {0} created,В разделе «{0}» ещё нет записей
+Nothing has been added yet.,Записи ещё не добавлены.
+Open list item,Открыть запись списка
+Pin,Закрепить
+Print Format {0} not available; using default,Форма печати {0} недоступна; используется стандартная форма
+Refreshing,Обновление
+Related Reports,Связанные отчёты
+Remove filter,Удалить фильтр
+Report generation failed,Не удалось сформировать отчёт
+Report generation failed {0},Не удалось сформировать отчёт: {0}
+Request via Web Form,Заявка через веб-форму
+Restrictions,Ограничения
+Select date,Выберите дату
+Select date range,Выберите диапазон дат
+Select list item,Выбрать запись списка
+Select period,Выберите период
+Select time,Выберите время
+Set the filters and generate a new one.,Установите фильтры и сформируйте отчёт заново.
+Set {0} to search,Укажите {0} для поиска
+Settings - {0},Настройки — {0}
+Show more,Показать ещё
+Something went wrong. Contact your System Manager.,Произошла ошибка. Обратитесь к администратору системы.
+Start with # to search by tag,Для поиска по метке начните с символа #
+"Text to match, % as wildcard",Текст для поиска; % заменяет любую последовательность символов
+This is a background report,Этот отчёт формируется в фоновом режиме
+This is a snapshot report generated {0}.,Это сохранённый результат отчёта от {0}.
+Unpin,Открепить
+Use ampersand to match multiple terms,Используйте символ & для поиска по нескольким условиям
+"Values, comma separated",Значения через запятую
+View Details,Открыть подробности
+and {0} more,и ещё {0}
+found,найдено
+to open Awesome Bar,для открытия поиска команд
+{0} uploaded files are waiting for review.,Загруженные файлы ожидают проверки: {0}.
+{0} {1} is linked with the following documents: {2},{0} {1} связан со следующими документами: {2}

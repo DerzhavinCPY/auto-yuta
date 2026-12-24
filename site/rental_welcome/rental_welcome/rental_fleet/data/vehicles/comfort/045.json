@@ -1,0 +1,44 @@
+{
+  "inventory_number": "045",
+  "brand": "Kia",
+  "model": "Cerato",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Комфорт",
+  "color": "Белый",
+  "year": 2024,
+  "transmission": "Автомат",
+  "power_hp": 150,
+  "body_type": "Седан",
+  "mileage_km": 36600,
+  "registration_plate": "Р212ОС 18",
+  "daily_rate": "3500.00",
+  "asset_value": "1799875.00",
+  "public_slug": "kia-cerato-white-p212oc-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Kia Cerato, белый цвет, госномер Р212ОС 18, ракурс 01",
+      "working_source_path": "фото для карточки измененные/045/045-01.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/kia-cerato-white-p212oc-18/view-1.png",
+      "source_width": 1536,
+      "source_height": 1024,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Kia Cerato, белый цвет, госномер Р212ОС 18, ракурс 02",
+      "working_source_path": "фото для карточки измененные/045/045-02.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/kia-cerato-white-p212oc-18/view-2.png",
+      "source_width": 1536,
+      "source_height": 1024,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

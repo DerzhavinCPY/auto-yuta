@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>{{ (title) | e }}</title>
+  <meta name="description" content="{{ (description) | e }}">
+  <link rel="icon" href="/assets/rental_welcome/images/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/rental_welcome/public_site/css/vehicles.css?v=5">
+  <link rel="stylesheet" href="/assets/rental_welcome/public_site/css/header-actions.css?v=4">
+  {% block extra_head %}{% endblock %}
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <a class="brand" href="/" aria-label="Auto-YUTA — на главную"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Auto-YUTA</a>
+      <span class="masthead-label">Прокат автомобилей</span>
+      {% include "templates/public_site/header_actions.html" %}
+    </header>
+    <main>{% block content %}{% endblock %}</main>
+    <footer class="page-foot"><span>{% block footer_start %}<a class="catalog-back" data-page-back href="/" aria-label="Назад" title="Назад"><svg width="68" height="40" viewBox="0 0 64 36" aria-hidden="true"><path d="M58 18H6M22 4 6 18 22 32"/></svg></a>{% endblock %}</span><span>{% block footer %}Прокат автомобилей{% endblock %}</span></footer>
+  </div>
+  <script src="/assets/rental_welcome/public_site/js/catalog-navigation.js" defer></script>
+  <script src="/assets/rental_welcome/public_site/js/page-navigation.js?v=1" defer></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "inventory_number": "076",
+  "brand": "Volkswagen",
+  "model": "Passat",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Бизнес",
+  "color": "Белый",
+  "year": 2024,
+  "transmission": "DSG",
+  "power_hp": 150,
+  "body_type": "Универсал",
+  "mileage_km": 36750,
+  "registration_plate": "Н555НН 18",
+  "daily_rate": "5000.00",
+  "asset_value": "1224713.00",
+  "public_slug": "volkswagen-passat-white-h555hh-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Volkswagen Passat, белый, Н555НН 18 — ракурс 01",
+      "working_source_path": "фото для карточки измененные/076/076-01.png",
+      "public_asset_path": "rental_fleet/vehicles/business/volkswagen-passat-white-h555hh-18/view-1.png",
+      "source_width": 1672,
+      "source_height": 941,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Volkswagen Passat, белый, Н555НН 18 — ракурс 02",
+      "working_source_path": "фото для карточки измененные/076/076-02.png",
+      "public_asset_path": "rental_fleet/vehicles/business/volkswagen-passat-white-h555hh-18/view-2.png",
+      "source_width": 1672,
+      "source_height": 941,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

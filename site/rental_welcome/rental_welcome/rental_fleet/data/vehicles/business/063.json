@@ -1,0 +1,44 @@
+{
+  "inventory_number": "063",
+  "brand": "Mercedes-Benz",
+  "model": "E200 W214",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Бизнес",
+  "color": "Чёрный",
+  "year": 2024,
+  "transmission": "Автомат",
+  "power_hp": 204,
+  "body_type": "Седан",
+  "mileage_km": 24800,
+  "registration_plate": "Х888ХХ 18",
+  "daily_rate": "7000.00",
+  "asset_value": "3638250.00",
+  "public_slug": "mercedes-benz-e200-w214-black-x888xx-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Mercedes-Benz E200 W214, чёрный, Х888ХХ 18, ракурс 01",
+      "working_source_path": "фото для карточки измененные/063/063-01.png",
+      "public_asset_path": "rental_fleet/vehicles/business/mercedes-benz-e200-w214-black-x888xx-18/view-1.png",
+      "source_width": 1672,
+      "source_height": 940,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Mercedes-Benz E200 W214, чёрный, Х888ХХ 18, ракурс 02",
+      "working_source_path": "фото для карточки измененные/063/063-02.png",
+      "public_asset_path": "rental_fleet/vehicles/business/mercedes-benz-e200-w214-black-x888xx-18/view-2.png",
+      "source_width": 1672,
+      "source_height": 940,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

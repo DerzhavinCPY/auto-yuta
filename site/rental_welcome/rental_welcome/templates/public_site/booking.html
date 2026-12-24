@@ -1,0 +1,94 @@
+{% extends "templates/public_site/base.html" %}
+{% block extra_head %}
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="same-origin">
+  {% if csrf_token %}<meta name="booking-csrf-token" content="{{ csrf_token | e }}">{% endif %}
+  <link rel="stylesheet" href="/assets/rental_welcome/public_site/css/booking.css">
+{% endblock %}
+{% block content %}
+  <section class="booking-panel" aria-labelledby="booking-heading"{% if booking_slug %} id="booking-page" data-booking-slug="{{ booking_slug | e }}"{% endif %}>
+    {% if vehicle %}
+    <a class="booking-back" href="/cars/{{ vehicle.public_slug | e }}">← К карточке автомобиля</a>
+    {% else %}
+    <a class="booking-back" href="/cars">← К каталогу автомобилей</a>
+    {% endif %}
+    <h1 id="booking-heading">Заявка на бронирование</h1>
+    {% if vehicle %}
+    <dl class="booking-summary">
+      <div><dt>Автомобиль</dt><dd>{{ vehicle.brand | e }} {{ vehicle.model | e }}</dd></div>
+      <div><dt>Госномер</dt><dd>{{ vehicle.registration_plate | e }}</dd></div>
+      <div><dt>Тариф</dt><dd>{{ vehicle.rate | e }} ₽ / сутки</dd></div>
+    </dl>
+    <p id="booking-fallback">Для бронирования позвоните по номеру <a href="tel:{{ contact_phone_href | e }}">{{ contact_phone | e }}</a>.</p>
+    <form id="booking-form" class="booking-form" method="post" hidden>
+      <p class="booking-wide booking-hint">Бронь подтверждается автоматически. Укажите электронную почту для письма с подтверждением в PDF.</p>
+      <label>Имя
+        <input name="customer_name" type="text" autocomplete="given-name" required maxlength="140">
+      </label>
+      <label>Отчество (при наличии)
+        <input name="customer_middle_name" type="text" autocomplete="additional-name" maxlength="140">
+      </label>
+      <label>Телефон
+        <input name="phone" type="tel" autocomplete="tel" placeholder="+7 900 000-00-00" pattern="\+7(?:[ \(\)\-]*[0-9]){10}" maxlength="32" required>
+      </label>
+      <label>Электронная почта
+        <input name="customer_email" type="email" autocomplete="email" maxlength="140" required>
+      </label>
+      <label>Дата выдачи
+        <input name="issue_date" type="date" required aria-describedby="booking-dates">
+      </label>
+      <label>Ожидаемая дата возврата
+        <input name="expected_return_date" type="date" required aria-describedby="booking-dates">
+      </label>
+      <p class="booking-wide booking-hint" id="booking-dates">При совпадении дат срок аренды составляет минимум одни сутки. Желаемые часы выдачи и возврата уточнит менеджер.</p>
+      <label>Тип клиента
+        <select name="customer_type" required>
+          <option value="">Выберите тип клиента</option>
+          <option value="Частное лицо">Частное лицо</option>
+          <option value="Организация">Организация</option>
+        </select>
+      </label>
+      <label id="company-field" hidden>Название организации
+        <input name="company_name" type="text" autocomplete="organization" maxlength="140">
+      </label>
+      <label class="booking-wide">Комментарий (необязательно)
+        <textarea name="comment" rows="3" maxlength="1000"></textarea>
+      </label>
+      <label hidden>Сайт
+        <input name="website" type="text" tabindex="-1" autocomplete="off">
+      </label>
+      <button class="booking-action booking-wide" name="submit" type="submit" disabled>Забронировать</button>
+    </form>
+    {% else %}
+    <p id="booking-fallback">Автомобиль не найден или недоступен для нового бронирования. Выберите автомобиль в каталоге или позвоните по номеру <a href="tel:{{ contact_phone_href | e }}">{{ contact_phone | e }}</a>.</p>
+    {% endif %}
+    {% if booking_slug %}
+    <p id="booking-status" class="booking-status" role="status"></p>
+    <button id="booking-retry" class="booking-secondary" type="button" hidden>Повторить проверку</button>
+    <section id="booking-result" class="booking-result" aria-labelledby="booking-result-heading" tabindex="-1" hidden>
+      <h2 id="booking-result-heading">Данные заявки</h2>
+      <dl class="booking-summary">
+        <div><dt>Автомобиль</dt><dd id="booking-vehicle"></dd></div>
+        <div><dt>Даты аренды</dt><dd id="booking-dates-result"></dd></div>
+        <div><dt>Статус</dt><dd id="booking-state"></dd></div>
+      </dl>
+      <p id="booking-storage-note" hidden>Браузер не смог сохранить доступ к заявке. Если закроете страницу, позвоните менеджеру по номеру <a href="tel:{{ contact_phone_href | e }}">{{ contact_phone | e }}</a>.</p>
+      <div class="booking-actions">
+        <button id="booking-cancel-start" class="booking-secondary" type="button" aria-controls="booking-confirmation" hidden>Отказаться от брони</button>
+        <button id="booking-new" class="booking-action" type="button" hidden>Новая заявка</button>
+      </div>
+      <div id="booking-confirmation" class="booking-confirmation" hidden>
+        <p>Подтвердите отказ от брони.</p>
+        <div class="booking-actions">
+          <button id="booking-cancel-submit" class="booking-action" type="button">Подтвердить отказ</button>
+          <button id="booking-cancel-back" class="booking-secondary" type="button">Оставить заявку</button>
+        </div>
+      </div>
+      <p>На другом устройстве узнать статус или отказаться от брони можно по телефону <a href="tel:{{ contact_phone_href | e }}">{{ contact_phone | e }}</a>.</p>
+    </section>
+    {% endif %}
+  </section>
+{% endblock %}
+{% block scripts %}{% if booking_slug %}
+  <script src="/assets/rental_welcome/public_site/js/booking.js?v=4" defer></script>
+{% endif %}{% endblock %}

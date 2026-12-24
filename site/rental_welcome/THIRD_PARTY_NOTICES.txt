@@ -1,0 +1,17 @@
+Background video
+Mixkit item 49: Closeup of red sports car.
+https://mixkit.co/free-stock-video/closeup-of-red-sports-car-49/
+https://assets.mixkit.co/videos/49/49-720.mp4
+Mixkit Stock Video Free License:
+https://mixkit.co/license/#videoFree
+https://mixkit.co/license/modal/videoFree/
+Terms: https://mixkit.co/terms/
+The poster image is a frame from this video; the inline preview uses a compressed excerpt.
+The video is illustrative; it does not represent the actual rental fleet.
+
+GSAP 3.14.2
+Copyright 2025, GreenSock. All rights reserved.
+Author: Jack Doyle, jack@greensock.com
+License: https://gsap.com/standard-license/
+https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js
+The original license header is retained in the library file.

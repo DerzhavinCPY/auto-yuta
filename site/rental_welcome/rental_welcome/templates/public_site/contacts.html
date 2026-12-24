@@ -1,0 +1,39 @@
+{% extends "templates/public_site/base.html" %}
+{% block extra_head %}
+  <link rel="stylesheet" href="/assets/rental_welcome/public_site/css/contacts.css?v=2">
+{% endblock %}
+{% block content %}
+  <div class="heading contacts-heading">
+    <div>
+      <p class="eyebrow"><a href="/">Auto-YUTA</a> / Контакты</p>
+      <h1>Связаться с нами</h1>
+      <p class="contacts-intro">Поможем выбрать автомобиль и уточнить условия аренды.</p>
+    </div>
+  </div>
+  <div class="contacts-layout">
+    <figure class="contacts-office">
+      <img src="/assets/rental_welcome/public_site/images/office-entrance.png" alt="Визуализация входной группы Auto-YUTA" width="1536" height="1024" fetchpriority="high">
+    </figure>
+    <section class="contacts-panel" aria-labelledby="contacts-title">
+      <p class="contacts-kicker">Прокат автомобилей</p>
+      <h2 id="contacts-title">Auto-YUTA в Ижевске</h2>
+      <dl class="contacts-list">
+        <div><dt>Адрес</dt><dd>{{ contacts.address | e }}</dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:{{ contacts.phone_href | e }}">{{ contacts.phone | e }}</a></dd></div>
+        <div><dt>Мобильный телефон</dt><dd><a href="tel:{{ contacts.mobile_phone_href | e }}">{{ contacts.mobile_phone | e }}</a></dd></div>
+        <div><dt>Электронная почта</dt><dd><a href="mailto:{{ contacts.email | e }}">{{ contacts.email | e }}</a></dd></div>
+      </dl>
+      <div class="contacts-buttons">
+        <a class="contacts-call" href="tel:{{ contacts.mobile_phone_href | e }}">Позвонить</a>
+        <a class="contacts-mail" href="mailto:{{ contacts.email | e }}">Написать на почту</a>
+      </div>
+    </section>
+  </div>
+  <section class="contacts-map" aria-labelledby="map-title">
+      <div class="contacts-map-heading"><h2 id="map-title">Как добраться</h2><p>{{ contacts.address | e }}</p></div>
+      <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=53.261967%2C56.846394%2C53.267967%2C56.850394&amp;layer=mapnik&amp;marker=56.848394%2C53.264967" title="Карта OpenStreetMap: Ижевск, улица Ленина, 112" width="720" height="450" loading="lazy" referrerpolicy="no-referrer" allowfullscreen></iframe>
+      <a class="contacts-map-link" href="{{ contacts.map_url | e }}" target="_blank" rel="noopener noreferrer">Открыть в Яндекс Картах <span aria-hidden="true">↗</span></a>
+  </section>
+  <div class="contacts-navigation"><a href="/cars">Выбрать автомобиль <span aria-hidden="true">→</span></a><a href="/rental-terms">Условия аренды <span aria-hidden="true">→</span></a></div>
+{% endblock %}
+{% block footer %}Прокат автомобилей в Ижевске{% endblock %}

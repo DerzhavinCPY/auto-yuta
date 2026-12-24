@@ -1,0 +1,46 @@
+{% extends "templates/web.html" %}
+{% block navbar %}{% endblock %}
+{% block footer %}{% endblock %}
+{% block banner %}{% endblock %}
+{% block favicon %}<link rel="icon" href="/assets/rental_welcome/images/mark.svg" type="image/svg+xml">{% endblock %}
+{% block head_include %}
+<link rel="stylesheet" href="/assets/rental_welcome/css/welcome.css?v=2">
+<link rel="stylesheet" href="/assets/rental_welcome/public_site/css/welcome-catalog.css?v=5">
+<link rel="stylesheet" href="/assets/rental_welcome/public_site/css/header-actions.css?v=4">
+{% endblock %}
+{% block content %}
+<main class="rental-shell" aria-labelledby="hero-title">
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span>Auto-YUTA<span class="brand-light">ПРОКАТ АВТОМОБИЛЕЙ</span></span></div>
+    {% set header_home_page = true %}
+    {% include "templates/public_site/header_actions.html" %}
+  </header>
+  <section class="hero">
+    <div class="hero-media" aria-hidden="true">
+      <video class="hero-video" id="hero-video" muted loop playsinline preload="metadata" poster="/assets/rental_welcome/images/welcome-poster.jpg" tabindex="-1">
+        <source src="/assets/rental_welcome/video/welcome.mp4" type="video/mp4">
+      </video>
+      <div class="hero-shade"></div>
+      <div class="hero-vignette"></div>
+    </div>
+    <div class="hero-content">
+      <p class="eyebrow hero-intro"><span></span>ПРОКАТ АВТОМОБИЛЕЙ</p>
+      <h1 id="hero-title"><span class="title-mask"><span>Ваш маршрут.</span></span><span class="title-mask"><span>Ваш <em>характер.</em></span></span></h1>
+      <p class="hero-description hero-intro">Выбери свою историю сам!</p>
+    </div>
+    <a class="catalog-nav hero-catalog" href="/cars" aria-label="Автомобили">
+      <span class="hero-catalog-label">Автомобили<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 16h21M18 7l9 9-9 9"/></svg></span>
+      <span class="hero-catalog-fill" aria-hidden="true"><span class="hero-catalog-label">Автомобили<svg viewBox="0 0 32 32"><path d="M5 16h21M18 7l9 9-9 9"/></svg></span></span>
+    </a>
+    <div class="hero-aside" aria-hidden="true"><span class="aside-line"></span><span>ЧУВСТВУЙТЕ ДОРОГУ</span></div>
+    <div class="hero-bottom">
+      <div class="video-controls"><span class="video-caption">ДОРОГА НАЧИНАЕТСЯ ЗДЕСЬ</span><button class="video-toggle" type="button" aria-controls="hero-video" aria-label="Включить фоновое видео" aria-pressed="false"><span class="playback-icon" aria-hidden="true"></span></button></div>
+    </div>
+  </section>
+</main>
+{% endblock %}
+{% block script %}
+<script src="/assets/rental_welcome/js/vendor/gsap.min.js"></script>
+<script src="/assets/rental_welcome/js/welcome.js"></script>
+<script src="/assets/rental_welcome/public_site/js/welcome-catalog.js?v=6"></script>
+{% endblock %}

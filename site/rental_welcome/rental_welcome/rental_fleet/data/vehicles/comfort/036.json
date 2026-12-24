@@ -1,0 +1,44 @@
+{
+  "inventory_number": "036",
+  "brand": "Škoda",
+  "model": "Octavia",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Комфорт",
+  "color": "Чёрный",
+  "year": 2024,
+  "transmission": "DSG",
+  "power_hp": 150,
+  "body_type": "Лифтбек",
+  "mileage_km": 36000,
+  "registration_plate": "Р717ОС 18",
+  "daily_rate": "3500.00",
+  "asset_value": "1299375.00",
+  "public_slug": "skoda-octavia-black-p717oc-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Škoda Octavia, чёрный цвет, госномер Р717ОС 18, ракурс 01",
+      "working_source_path": "фото для карточки измененные/036/036-01.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/skoda-octavia-black-p717oc-18/view-1.png",
+      "source_width": 1774,
+      "source_height": 887,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Škoda Octavia, чёрный цвет, госномер Р717ОС 18, ракурс 02",
+      "working_source_path": "фото для карточки измененные/036/036-02.png",
+      "public_asset_path": "rental_fleet/vehicles/comfort/skoda-octavia-black-p717oc-18/view-2.png",
+      "source_width": 1791,
+      "source_height": 878,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

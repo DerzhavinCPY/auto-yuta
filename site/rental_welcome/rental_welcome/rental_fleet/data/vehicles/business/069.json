@@ -1,0 +1,44 @@
+{
+  "inventory_number": "069",
+  "brand": "Kia",
+  "model": "K5",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Бизнес",
+  "color": "Чёрный",
+  "year": 2024,
+  "transmission": "Автомат",
+  "power_hp": 160,
+  "body_type": "Седан",
+  "mileage_km": 38200,
+  "registration_plate": "Е666ЕЕ 18",
+  "daily_rate": "5000.00",
+  "asset_value": "2557500.00",
+  "public_slug": "kia-k5-black-e666ee-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Kia K5, чёрный, Е666ЕЕ 18, ракурс 01",
+      "working_source_path": "фото для карточки измененные/069/069-01.png",
+      "public_asset_path": "rental_fleet/vehicles/business/kia-k5-black-e666ee-18/view-1.png",
+      "source_width": 1947,
+      "source_height": 808,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Kia K5, чёрный, Е666ЕЕ 18, ракурс 02",
+      "working_source_path": "фото для карточки измененные/069/069-02.png",
+      "public_asset_path": "rental_fleet/vehicles/business/kia-k5-black-e666ee-18/view-2.png",
+      "source_width": 1536,
+      "source_height": 1024,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

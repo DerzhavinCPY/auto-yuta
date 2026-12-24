@@ -1,0 +1,35 @@
+{% extends "templates/public_site/base.html" %}
+{% block content %}
+      <div class="heading"><div><p class="eyebrow"><a href="/">На главную</a></p><h1>Автомобили</h1></div></div>
+      <form class="catalog-filters" action="/cars" method="get" aria-label="Фильтры автомобилей">
+        <label>Класс проката<select name="class_key"><option value="">Все классы</option>{% for key in filter_options.class_key %}<option value="{{ (key) | e }}"{% if filters.get('class_key') == key %} selected{% endif %}>{{ (class_labels[key]) | e }}</option>{% endfor %}</select></label>
+        <label>Марка<select name="brand"><option value="">Все марки</option>{% for value in filter_options.brand %}<option value="{{ (value) | e }}"{% if filters.get('brand') == value %} selected{% endif %}>{{ (value) | e }}</option>{% endfor %}</select></label>
+        <label>Кузов<select name="body_type"><option value="">Все типы кузова</option>{% for value in filter_options.body_type %}<option value="{{ (value) | e }}"{% if filters.get('body_type') == value %} selected{% endif %}>{{ (value) | e }}</option>{% endfor %}</select></label>
+        <button type="submit" class="filter-submit">Показать</button><a class="reset-filters" href="/cars">Сбросить</a>
+      </form>
+      {% if filter_error %}
+      <p class="catalog-message" role="alert">{{ (filter_error) | e }}</p>
+      {% elif not vehicles %}
+      <div class="catalog-message"><h2>Автомобили не найдены</h2><p>По выбранным параметрам нет автомобилей. <a href="/cars">Сбросить фильтры</a></p></div>
+      {% else %}
+      <div class="catalog-grid">
+        {% for vehicle in vehicles %}
+        <article class="catalog-card">
+          <a class="catalog-photo" data-vehicle="{{ (vehicle.public_slug) | e }}" href="{{ (vehicle.detail_url) | e }}" tabindex="-1"><img src="{{ (vehicle.photos[0].url) | e }}" width="{{ (vehicle.photos[0].source_width) | e }}" height="{{ (vehicle.photos[0].source_height) | e }}" alt="{{ (vehicle.photos[0].alt) | e }}" loading="lazy"></a>
+          <div class="catalog-information">
+            <p class="eyebrow">{{ (vehicle.rental_class) | e }} / {{ (vehicle.color) | e }}</p>
+            <h2>{{ (vehicle.display_name) | e }}</h2>
+            <p class="catalog-specs">{{ (vehicle.year) | e }} · {{ (vehicle.transmission) | e }} · {{ (vehicle.power_hp) | e }} л.с.<br>{{ (vehicle.body_type) | e }} · {{ (vehicle.mileage) | e }} км</p>
+            <p class="catalog-registration">Госномер <span>{{ (vehicle.registration_plate) | e }}</span></p>
+            <p class="price"><strong>{{ (vehicle.rate) | e }} ₽</strong><span>/ сутки</span></p>
+            <a class="details-link" href="{{ (vehicle.detail_url) | e }}" aria-label="Подробнее — {{ (vehicle.display_name) | e }}, {{ (vehicle.registration_plate) | e }}">Подробнее <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+      {% endif %}
+{% endblock %}
+{% block scripts %}
+  <script type="application/json" id="catalog-photo-data">{{ catalog_json | safe }}</script>
+  <script src="/assets/rental_welcome/public_site/js/vehicle-gallery.js" defer></script>
+{% endblock %}

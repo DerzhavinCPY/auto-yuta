@@ -1,0 +1,44 @@
+{
+  "inventory_number": "082",
+  "brand": "Mercedes-Benz",
+  "model": "S350d W222",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Премиум",
+  "color": "Белый",
+  "year": 2024,
+  "transmission": "Автомат",
+  "power_hp": 286,
+  "body_type": "Седан",
+  "mileage_km": 37150,
+  "registration_plate": "Х007ХХ 18",
+  "daily_rate": "17000.00",
+  "asset_value": "3080000.00",
+  "public_slug": "mercedes-benz-s350d-w222-white-x007xx-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Вид спереди",
+      "alt": "Mercedes-Benz S350d W222, белый цвет, вид спереди, госномер Х007ХХ 18",
+      "working_source_path": "фото для карточки измененные/082/082-01_front.png",
+      "public_asset_path": "rental_fleet/vehicles/premium/mercedes-benz-s350d-w222-white-x007xx-18/view-1.png",
+      "source_width": 1448,
+      "source_height": 1086,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Вид сзади",
+      "alt": "Mercedes-Benz S350d W222, белый цвет, вид сзади, госномер Х007ХХ 18",
+      "working_source_path": "фото для карточки измененные/082/082-02_rear.png",
+      "public_asset_path": "rental_fleet/vehicles/premium/mercedes-benz-s350d-w222-white-x007xx-18/view-2.png",
+      "source_width": 1774,
+      "source_height": 887,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

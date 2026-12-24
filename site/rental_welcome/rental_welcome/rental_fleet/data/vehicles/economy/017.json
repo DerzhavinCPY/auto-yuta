@@ -1,0 +1,44 @@
+{
+  "inventory_number": "017",
+  "brand": "Solaris",
+  "model": "KRS",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Эконом",
+  "color": "Белый",
+  "year": 2024,
+  "transmission": "Автомат",
+  "power_hp": 123,
+  "body_type": "Седан",
+  "mileage_km": 20900,
+  "registration_plate": "С898ОО 18",
+  "asset_value": "1558688.00",
+  "public_slug": "solaris-krs-white-c898oo-18",
+  "daily_rate": "2000.00",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Solaris KRS, белый, госномер С898ОО 18, ракурс 01",
+      "working_source_path": "фото для карточки измененные/017/017-01.png",
+      "public_asset_path": "rental_fleet/vehicles/economy/solaris-krs-white-c898oo-18/view-1.png",
+      "source_width": 1536,
+      "source_height": 1024,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Solaris KRS, белый, госномер С898ОО 18, ракурс 02",
+      "working_source_path": "фото для карточки измененные/017/017-02.png",
+      "public_asset_path": "rental_fleet/vehicles/economy/solaris-krs-white-c898oo-18/view-2.png",
+      "source_width": 1448,
+      "source_height": 1086,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "inventory_number": "079",
+  "brand": "Mazda",
+  "model": "6",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Бизнес",
+  "color": "Чёрный",
+  "year": 2024,
+  "transmission": "Автомат",
+  "power_hp": 194,
+  "body_type": "Седан",
+  "mileage_km": 38600,
+  "registration_plate": "О888ОО 18",
+  "daily_rate": "5000.00",
+  "asset_value": "1401263.00",
+  "public_slug": "mazda-6-black-o888oo-18",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Mazda 6, чёрный, О888ОО 18 — ракурс 01",
+      "working_source_path": "фото для карточки измененные/079/079-01.png",
+      "public_asset_path": "rental_fleet/vehicles/business/mazda-6-black-o888oo-18/view-1.png",
+      "source_width": 1536,
+      "source_height": 1024,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Mazda 6, чёрный, О888ОО 18 — ракурс 02",
+      "working_source_path": "фото для карточки измененные/079/079-02.png",
+      "public_asset_path": "rental_fleet/vehicles/business/mazda-6-black-o888oo-18/view-2.png",
+      "source_width": 1536,
+      "source_height": 1024,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

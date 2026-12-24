@@ -1,0 +1,44 @@
+{
+  "inventory_number": "026",
+  "brand": "Solaris",
+  "model": "HS",
+  "modification": null,
+  "generation": null,
+  "rental_class": "Эконом",
+  "color": "Чёрный",
+  "year": 2024,
+  "transmission": "Автомат",
+  "power_hp": 123,
+  "body_type": "Седан",
+  "mileage_km": 19450,
+  "registration_plate": "Х616АХ 18",
+  "asset_value": "1555500.00",
+  "public_slug": "solaris-hs-black-x616ax-18",
+  "daily_rate": "2000.00",
+  "photos": [
+    {
+      "view": 1,
+      "caption": "Ракурс 01",
+      "alt": "Solaris HS, чёрный, госномер Х616АХ 18, ракурс 01",
+      "working_source_path": "фото для карточки измененные/026/026-01.png",
+      "public_asset_path": "rental_fleet/vehicles/economy/solaris-hs-black-x616ax-18/view-1.png",
+      "source_width": 1585,
+      "source_height": 992,
+      "plate_visible": true,
+      "plate_asset_path": null,
+      "plate_corners": null
+    },
+    {
+      "view": 2,
+      "caption": "Ракурс 02",
+      "alt": "Solaris HS, чёрный, госномер Х616АХ 18, ракурс 02",
+      "working_source_path": "фото для карточки измененные/026/026-02.png",
+      "public_asset_path": "rental_fleet/vehicles/economy/solaris-hs-black-x616ax-18/view-2.png",
+      "source_width": 1898,
+      "source_height": 829,
+      "plate_visible": false,
+      "plate_asset_path": null,
+      "plate_corners": null
+    }
+  ]
+}

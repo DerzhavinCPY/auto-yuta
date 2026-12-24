@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "application": "Auto-YUTA",
+  "frappe": "16.61.0",
+  "python": "3.14.10",
+  "node": "24.22.3",
+  "vehicles": 92,
+  "photos": 184,
+  "bytes": 2255320704,
+  "sha256": "62a55345351def20c4dbe21fbb99f397d3aca4706779f662be514d1412907ad4",
+  "parts": [
+    {
+      "name": "rootfs.tar.gz.001",
+      "bytes": 805306368,
+      "sha256": "2c0c2dc3990dc781ca0f67cc3b48c92718d7a680aec703602e915b2efd0231fb",
+      "url": "https://github.com/DerzhavinCPY/auto-yuta/releases/download/windows-wsl-1/rootfs.tar.gz.001"
+    },
+    {
+      "name": "rootfs.tar.gz.002",
+      "bytes": 805306368,
+      "sha256": "17dc43fa3e8da9659add3301e09bdb0a4479bbd5dc6d7e2ffa2efbfadafa7e94",
+      "url": "https://github.com/DerzhavinCPY/auto-yuta/releases/download/windows-wsl-1/rootfs.tar.gz.002"
+    },
+    {
+      "name": "rootfs.tar.gz.003",
+      "bytes": 644707968,
+      "sha256": "0db7736290d4b1f45535e220342f9e1762c7b4888e969c2ff4e3f7900ae40f03",
+      "url": "https://github.com/DerzhavinCPY/auto-yuta/releases/download/windows-wsl-1/rootfs.tar.gz.003"
+    }
+  ]
+}
